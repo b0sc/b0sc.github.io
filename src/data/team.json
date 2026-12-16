@@ -2,80 +2,87 @@
   "executives": [
     {
       "title": "President",
-      "name": "Nirajan Subedi",
-      "description": "Tech Enthusiast. Skilled in Machine Learning and AI. Passionate Educator and Team Leader. Hackathon Innovator. Proficient in Git, Python, and Project Management.",
-      "profile": "/team/tenure-2026/Nirajan.png",
-      "link": "https://www.linkedin.com/in/nirajan-subedi-141ba4281/"
-    },
-    {
-      "title": "Vice-President",
       "name": "Siddanta Sodari",
       "description": "Hi, I'm Siddanta — a passionate and curious individual with a drive to learn, grow, and make a meaningful impact. I enjoy exploring new ideas and turning them into practical solutions.",
-      "profile": "/team/tenure-2026/siddanta.jpg",
+      "profile": "/team/tenure-2027/executives/siddanta-sodari.webp",
       "link": "https://www.linkedin.com/in/siddanta-sodari-08596a335/"
     },
     {
-      "title": "Secretary",
-      "name": "Prabin Kunwar",
-      "description": "A tech enthusiast passionate about innovation, system optimization, and merging cultural heritage with modern solutions.",
-      "profile": "/team/tenure-2026/Prabinkunwar.jpg",
-      "link": "https://www.linkedin.com/in/prabin-kunwar-88250b33b/"
-    },
-    {
-      "title": "Vice-Secretary",
-      "name": "Srishan Chaudhary",
-      "description": "1+ Year of Experience in Cyber Security. Frontend Developer. Actively Practice Cyber Security. Skilled in Leadership and Management.",
-      "profile": "/team/tenure-2026/srisan.png",
-      "link": "https://www.linkedin.com/in/srisanchaudhary/"
-    },
-    {
-      "title": "Treasurer",
-      "name": "Jasmine Bhagat",
-      "description": "1+ Year of Experience in Cyber Security. Frontend Developer. Actively Practice Cyber Security. Skilled in Leadership and Management.",
-      "profile": "/team/tenure-2025/jasmine-js.png",
-      "link": "https://www.facebook.com/jasmine.bhagat.733"
-    },
-    {
-      "title": "Web Engineer",
+      "title": "Vice-President",
       "name": "Saroj Adhikari",
       "description": "I am a passionate software developer skilled in frontend technologies and JavaScript. With a strong work ethic and a love for innovation, I thrive on solving complex problems and creating impactful digital solutions.",
-      "profile": "/team/tenure-2026/saroj.jpeg",
+      "profile": "/team/tenure-2027/executives/saroj-adhikari.webp",
       "link": "https://www.linkedin.com/in/saroj-adhikari-53466a323/"
     },
     {
+      "title": "Secretary",
+      "name": "Krishala Lamichhane",
+      "description": "Secretary of the BOSC Executive Committee, 2026/27.",
+      "profile": "/team/tenure-2027/executives/krishala-lamichhane.webp",
+      "link": "https://www.facebook.com/birendraopensourceclub"
+    },
+    {
+      "title": "Vice-Secretary",
+      "name": "Suyana Kandel",
+      "description": "Vice-Secretary of the BOSC Executive Committee, 2026/27.",
+      "profile": "/team/tenure-2027/executives/suyana-kandel.webp",
+      "link": "https://www.facebook.com/birendraopensourceclub"
+    },
+    {
+      "title": "Treasurer",
+      "name": "Bijen Wagle",
+      "description": "Treasurer of the BOSC Executive Committee, 2026/27.",
+      "profile": "/team/tenure-2027/executives/bijen-wagle.webp",
+      "link": "https://www.facebook.com/birendraopensourceclub"
+    },
+    {
+      "title": "Graphics Handler",
+      "name": "Rajan Mahato",
+      "description": "Designs BOSC's posters and visuals for 2026/27.",
+      "profile": "/team/tenure-2027/executives/rajan-mahato.webp",
+      "link": "https://www.facebook.com/birendraopensourceclub"
+    },
+    {
       "title": "Web Engineer",
-      "name": "Sumit Poudel",
-      "description": "I am a passionate software developer skilled in frontend technologies and JavaScript. With a strong work ethic and a love for innovation, I thrive on solving complex problems and creating impactful digital solutions.",
-      "profile": "/team/tenure-2026/sumit.jpg",
-      "link": "https://www.linkedin.com/in/sumit-poudel-99aa71302/"
+      "name": "Saugat Shah",
+      "description": "Builds and maintains bosc.org.np for 2026/27.",
+      "profile": "/team/tenure-2027/executives/saugat-shah.webp",
+      "link": "https://www.facebook.com/birendraopensourceclub"
     },
     {
-      "title": "Graphics Handler",
-      "name": "Yogesh Sunar",
-      "description": "1+ years of experience in Graphics Designing, UI/UX and content creation. Proficient in Photoshop, Canva, Figma, keyword research and on-page optimization",
-      "profile": "/team/tenure-2025/yogesh-gh.jpg",
-      "link": "https://www.facebook.com/yogesh.sunar.507"
+      "title": "Web Engineer · Community Manager",
+      "name": "Bibek Poudel",
+      "description": "Works on bosc.org.np and looks after the BOSC community, 2026/27.",
+      "profile": "/team/tenure-2027/executives/bibek-poudel.webp",
+      "link": "https://www.facebook.com/birendraopensourceclub"
     },
     {
-      "title": "Graphics Handler",
-      "name": "Sushma Adhikari",
-      "description": "2+ years of experience in content creation and Social Media Handling. Proficient in keyword research and on-page optimization",
-      "profile": "/team/tenure-2026/sushma.jpg",
-      "link": "https://www.linkedin.com/in/sushma-adhikari-848a21347/"
+      "title": "Web Engineer · Community Manager",
+      "name": "Manish Dhakal",
+      "description": "Works on bosc.org.np and looks after the BOSC community, 2026/27.",
+      "profile": "/team/tenure-2027/executives/manish-dhakal.webp",
+      "link": "https://www.facebook.com/birendraopensourceclub"
     },
     {
-      "title": "Community Manager",
-      "name": "Sujan Giri",
-      "description": "1+ years of experience in content creation and Social Media Handling. Proficient in keyword research and on-page optimization",
-      "profile": "/team/tenure-2026/sujangiri.jpeg",
-      "link": "https://www.linkedin.com/in/sujan-g-4764522ab/"
+      "title": "Outreach Manager",
+      "name": "Bishwa Ghimire",
+      "description": "Connects BOSC with partners, campuses and communities, 2026/27.",
+      "profile": "/team/tenure-2027/executives/bishwa-ghimire.webp",
+      "link": "https://www.facebook.com/birendraopensourceclub"
     },
     {
-      "title": "Community Manager",
-      "name": "Mamta Baral",
-      "description": "1+ years of experience in content creation and Social Media Handling. Proficient in keyword research and on-page optimization",
-      "profile": "/team/tenure-2026/mamta.jpg",
-      "link": "https://www.linkedin.com/in/mamtaabral8946/"
+      "title": "Discord Manager",
+      "name": "Apil Poudel",
+      "description": "Runs the BOSC Discord server, 2026/27.",
+      "profile": "/team/tenure-2027/executives/apil-poudel.webp",
+      "link": "https://www.facebook.com/birendraopensourceclub"
+    },
+    {
+      "title": "Host",
+      "name": "Aashaya Tiwari",
+      "description": "Hosts BOSC events and sessions, 2026/27.",
+      "profile": "/team/tenure-2027/executives/aashaya-tiwari.webp",
+      "link": "https://www.facebook.com/birendraopensourceclub"
     }
   ],
   "members": [
@@ -180,21 +187,70 @@
   ],
   "immediate-past": [
     {
-      "title": "President | 2024-2025",
-      "name": "Achyut Koirala",
-      "description": "2+ Years of Experience in Backend Development. Proficient in Go and Node.js. Open Source Contributor and API Penetration Tester.",
-      "profile": "/team/tenure-2025/achyut-president.jpeg",
-      "link": "https://achyutkoirala.com.np"
+      "title": "President | 2025-2026",
+      "name": "Nirajan Subedi",
+      "description": "Tech Enthusiast. Skilled in Machine Learning and AI. Passionate Educator and Team Leader. Hackathon Innovator. Proficient in Git, Python, and Project Management.",
+      "profile": "/team/tenure-2026/Nirajan.png",
+      "link": "https://www.linkedin.com/in/nirajan-subedi-141ba4281/"
     },
     {
-      "title": "Vice-President | 2024-2025",
-      "name": "Shriram Lamichhane",
-      "description": "2+ Years of Experience as Android Developer. Proficient in Java and Kotlin. Open Source Enthusiast. Cyber Security Enthusiast and Freelancer.",
-      "profile": "/team/tenure-2025/shriram-vp.jpg",
-      "link": "https://www.youtube.com/thesrzone"
+      "title": "Secretary | 2025-2026",
+      "name": "Prabin Kunwar",
+      "description": "A tech enthusiast passionate about innovation, system optimization, and merging cultural heritage with modern solutions.",
+      "profile": "/team/tenure-2026/Prabinkunwar.jpg",
+      "link": "https://www.linkedin.com/in/prabin-kunwar-88250b33b/"
     }
   ],
   "alumni": [
+    {
+      "title": "Vice-Secretary | 2025-2026",
+      "name": "Srishan Chaudhary",
+      "description": "1+ Year of Experience in Cyber Security. Frontend Developer. Actively Practice Cyber Security. Skilled in Leadership and Management.",
+      "profile": "/team/tenure-2026/srisan.png",
+      "link": "https://www.linkedin.com/in/srisanchaudhary/"
+    },
+    {
+      "title": "Treasurer | 2025-2026",
+      "name": "Jasmine Bhagat",
+      "description": "1+ Year of Experience in Cyber Security. Frontend Developer. Actively Practice Cyber Security. Skilled in Leadership and Management.",
+      "profile": "/team/tenure-2025/jasmine-js.png",
+      "link": "https://www.facebook.com/jasmine.bhagat.733"
+    },
+    {
+      "title": "Web Engineer | 2025-2026",
+      "name": "Sumit Poudel",
+      "description": "I am a passionate software developer skilled in frontend technologies and JavaScript. With a strong work ethic and a love for innovation, I thrive on solving complex problems and creating impactful digital solutions.",
+      "profile": "/team/tenure-2026/sumit.jpg",
+      "link": "https://www.linkedin.com/in/sumit-poudel-99aa71302/"
+    },
+    {
+      "title": "Graphics Handler | 2025-2026",
+      "name": "Yogesh Sunar",
+      "description": "1+ years of experience in Graphics Designing, UI/UX and content creation. Proficient in Photoshop, Canva, Figma, keyword research and on-page optimization",
+      "profile": "/team/tenure-2025/yogesh-gh.jpg",
+      "link": "https://www.facebook.com/yogesh.sunar.507"
+    },
+    {
+      "title": "Graphics Handler | 2025-2026",
+      "name": "Sushma Adhikari",
+      "description": "2+ years of experience in content creation and Social Media Handling. Proficient in keyword research and on-page optimization",
+      "profile": "/team/tenure-2026/sushma.jpg",
+      "link": "https://www.linkedin.com/in/sushma-adhikari-848a21347/"
+    },
+    {
+      "title": "Community Manager | 2025-2026",
+      "name": "Sujan Giri",
+      "description": "1+ years of experience in content creation and Social Media Handling. Proficient in keyword research and on-page optimization",
+      "profile": "/team/tenure-2026/sujangiri.jpeg",
+      "link": "https://www.linkedin.com/in/sujan-g-4764522ab/"
+    },
+    {
+      "title": "Community Manager | 2025-2026",
+      "name": "Mamta Baral",
+      "description": "1+ years of experience in content creation and Social Media Handling. Proficient in keyword research and on-page optimization",
+      "profile": "/team/tenure-2026/mamta.jpg",
+      "link": "https://www.linkedin.com/in/mamtaabral8946/"
+    },
     {
       "title": "Advisor | 2021-2023",
       "name": "Rajiv Aryal",
