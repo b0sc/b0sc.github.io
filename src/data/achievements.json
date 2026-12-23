@@ -7,7 +7,7 @@
     "category": "Research Track: Nepali Sign Language",
     "team": ["Siddanta Sodari (team lead)", "Rajib Sedai"],
     "summary": "Team BOSC reached the finals of the AiDA Impact Challenge 2026 research track with a Nepali Sign Language system that works from MediaPipe 3D landmarks only: it translates signed phrases into Devanagari text and recognises isolated signs across 1,498 labels, using ensembles of five encoder architectures (Conv-Transformer, ST-GCN, BiGRU, TCN and Conformer). The full code, report and trained weights are open source.",
-    "image": "",
+    "image": "/achievements/aida-2026-finalists.webp",
     "links": [
       {
         "label": "Finalist announcement",
