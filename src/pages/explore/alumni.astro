@@ -6,11 +6,43 @@ import teamData from "../../data/team.json"
 import MemberCard from "../../components/Cards/MemberCard.astro"
 
 export const prerender = true
+
+// Alumni = the immediate-past committee (also featured on the home page)
+// plus everyone in `alumni`. Titles look like "President | 2025-2026"; the
+// part after "|" is the tenure we group by, newest first.
+type Member = (typeof teamData.alumni)[number]
+const all: Member[] = [...teamData["immediate-past"], ...teamData.alumni]
+
+const ROLE_ORDER = [
+  "President",
+  "Vice-President",
+  "Secretary",
+  "Vice-Secretary",
+  "Treasurer",
+  "Advisor",
+]
+const roleRank = (m: Member) => {
+  const i = ROLE_ORDER.indexOf(m.title.split("|")[0].trim())
+  return i === -1 ? ROLE_ORDER.length : i
+}
+const tenureOf = (m: Member) => m.title.split("|")[1]?.trim() ?? ""
+const endYear = (t: string) => Number(t.split("-").pop()) || 0
+
+const groups = new Map<string, Member[]>()
+for (const m of all) {
+  const t = tenureOf(m)
+  groups.set(t, [...(groups.get(t) ?? []), m])
+}
+const tenures = [...groups.keys()]
+  .filter((t) => t)
+  .sort((a, b) => endYear(b) - endYear(a) || b.localeCompare(a))
+const undated = groups.get("") ?? []
 ---
 
 <Layout
   title="BOSC - Alumni"
-  description="Meet the talented alumni of the Birendra Open Source Club."
+  description="Meet the past executive committees and alumni of the Birendra Open Source Club."
+  url="https://bosc.org.np/explore/alumni"
 >
   <main class="pt-7 pb-16">
     <Container>
@@ -24,20 +56,53 @@ export const prerender = true
             >
               Alumni
             </h2>
-            <div
-              class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4 mt-12"
-            >
-              <MemberCard members={teamData.alumni} />
-            </div>
-            <h2 class="col-span-4 text-center text-[var(--text-muted)] mt-8">
+            <p class="text-center text-[var(--text-muted)]">
+              {all.length} people who built BOSC, grouped by tenure.
+            </p>
+
+            {
+              tenures.map((tenure) => (
+                <section class="mt-12" id={`tenure-${tenure}`}>
+                  <h3 class="mb-6 text-2xl font-extrabold tracking-tight text-[var(--text-color)]">
+                    <span class="px-1.5 bg-lime-500 rounded-md text-black">
+                      {tenure}
+                    </span>
+                  </h3>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+                    <MemberCard
+                      members={[...(groups.get(tenure) ?? [])].sort(
+                        (a, b) => roleRank(a) - roleRank(b)
+                      )}
+                    />
+                  </div>
+                </section>
+              ))
+            }
+
+            {
+              undated.length > 0 && (
+                <section class="mt-12">
+                  <h3 class="mb-6 text-2xl font-extrabold tracking-tight text-[var(--text-color)]">
+                    <span class="px-1.5 bg-lime-500 rounded-md text-black">
+                      More alumni
+                    </span>
+                  </h3>
+                  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+                    <MemberCard members={undated} />
+                  </div>
+                </section>
+              )
+            }
+
+            <p class="text-center text-[var(--text-muted)] mt-12">
               If you are an alumni and want to be featured here, please create a
               pull request on our <a
                 class="text-lime-500 hover:text-lime-600"
                 href="https://github.com/b0sc/b0sc.github.io/"
               >
                 GitHub Repo
-              </a> with appropriate changes in the code.
-            </h2>
+              </a> adding yourself to <code>src/data/team.json</code>.
+            </p>
           </div>
         </div>
       </div>

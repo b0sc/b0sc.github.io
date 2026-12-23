@@ -69,7 +69,8 @@ The site is built with [Astro](https://astro.build) and [Tailwind CSS](https://t
 │   │   ├── Icons/            # SVG icon components
 │   │   └── TopEvent/         # Sections of the home page "events" block
 │   ├── content/
-│   │   └── blog/             # Blog articles in Markdown
+│   │   ├── blog/             # Blog articles in Markdown
+│   │   └── documents/        # Club documents (constitution)
 │   ├── data/                 # JSON data (events, team, notes, opportunities, ...)
 │   ├── layouts/
 │   │   └── Layout.astro      # Base HTML layout used by every page
@@ -87,7 +88,10 @@ The site is built with [Astro](https://astro.build) and [Tailwind CSS](https://t
 | :---------------------------- | :------------------------------------------------- |
 | `/`                           | `src/pages/index.astro`                            |
 | `/about`                      | `src/pages/about.astro`                            |
-| `/explore/<section>`          | `src/pages/explore/*.astro`                        |
+| `/explore`                    | Redirects to `/explore/articles`                   |
+| `/explore/<section>`          | `src/pages/explore/*.astro` (sidebar: `src/components/ExploreNav.astro`) |
+| `/explore/achievements`       | `src/data/achievements.json`                       |
+| `/explore/alumni`             | `src/data/team.json` (`immediate-past` + `alumni`, grouped by tenure) |
 | `/explore/article/<slug>`     | `src/content/blog/*.md`                            |
 | `/explore/events/<id>`        | `src/data/events.json`                             |
 | `/notes/<faculty>/<semester>` | `src/data/notes-<faculty>.json`                    |
@@ -101,7 +105,9 @@ The site is built with [Astro](https://astro.build) and [Tailwind CSS](https://t
 
 - **Blog article:** add `src/content/blog/<slug>.md` using kebab-case for the file name. The frontmatter fields (`title`, `pubDate`, `author`, `authImage`, `coverImage`, `slug`, `summary`, `type`) are validated by `src/content.config.ts`. Put images in `public/blogs_assets/<slug>/` and reference them with site-absolute paths such as `/blogs_assets/<slug>/cover.png`. Do not prefix paths with `/public`.
 - **Event:** add an entry to `src/data/events.json` and put its photos in `public/events/<id>/`.
-- **Member, executive or alumni:** edit `src/data/team.json`.
+- **Member, executive or alumni:** edit `src/data/team.json`. Write titles as `Role | YYYY-YYYY` (for example `President | 2025-2026`): the alumni page groups people by the tenure after the `|`. At each handover, move the outgoing committee's president and secretary into `immediate-past` (shown on the home page and the alumni page) and the previous `immediate-past` entries into `alumni`.
+- **Achievement:** add an entry to `src/data/achievements.json` (`id`, `date` as `YYYY-MM-DD`, `title`, `event`, `category`, `team`, `summary`, optional `image`, and `links` to the official announcement and the code). The newest one is featured on the home page; all of them appear on `/explore/achievements`.
+- **New `/explore` section:** add `src/pages/explore/<section>.astro` that renders `<ExploreNav />`, then add the link to `navLinks` in `src/components/ExploreNav.astro`. Add the section name to the `tabs` list in `src/pages/blogs/index.astro` so old `/blogs#<section>` links still land on it.
 - **Opportunity:** add an entry to `src/data/opportunities.json`. Link only to the official page, describe only what that page says, and set `lastVerified` to the date you checked it. `deadline` (optional, `YYYY-MM-DD`) floats the card to the top until that date passes.
 - **Notes:** each program has `src/data/notes-<program>.json` with its official `curriculum` link, `studySites` and per-course `pastQuestionsLink` / `notesLink`. Free courses and books are matched to courses by name through `src/data/learning-resources.json`, so add a topic and a `rules` pattern there instead of repeating links per course.
 - **Constitution and other club documents:** edit the Markdown in `src/content/documents/`.
