@@ -3,7 +3,7 @@ title: "Why Open Source Matters in Nepal 🇳🇵"
 pubDate: 2026-10-04
 author: "Saroj Adhikari"
 authImage: "/team/tenure-2026/saroj.jpeg"
-coverImage: "/public/openSoftware.jpg"
+coverImage: "/openSoftware.jpg"
 summary: "Why open source matters in Nepal and how students can learn, contribute, and find opportunities through open-source communities."
 type: "Article"
 ---

@@ -268,9 +268,7 @@ export const prerender = true
               <span class="text-m font-medium">Event Time: {stats.time}</span>
             </div>
             <a
-              href={links.registration === ""
-                ? links.social
-                : links.registration}
+              href={links.registration?.trim() || links.social?.trim()}
               target="_blank"
               rel="noopener noreferrer"
               class="px-5 py-1.5 bg-[var(--primary-btn-bg)] hover:bg-[var(--primary-btn-hover-bg)] text-[var(--primary-btn-text)] hover:text-[var(--primary-btn-hover-text)] border border-[var(--primary-btn-bg)] rounded-xl justify-center items-center inline-flex transition-colors duration-300"

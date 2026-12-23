@@ -1,10 +1,14 @@
 ---
 const { pathname } = Astro.url
-const isActive = (href: string) => pathname.startsWith(href)
+const isActive = (href: string) => {
+  const path = pathname.replace(/\/$/, "")
+  return path === href || path.startsWith(href + "/")
+}
 
 const navLinks = [
   { href: "/explore/articles", label: "Articles" },
   { href: "/explore/events", label: "Events" },
+  { href: "/explore/achievements", label: "Achievements" },
   { href: "/explore/opportunities", label: "Opportunities" },
   { href: "/explore/alumni", label: "Alumni" },
   { href: "/explore/executives", label: "Executives" },
