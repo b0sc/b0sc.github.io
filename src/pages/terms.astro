@@ -1,0 +1,114 @@
+---
+import Layout from "../layouts/Layout.astro"
+import Container from "../components/Container.astro"
+import Topic from "../components/Topic.astro"
+
+const LAST_UPDATED = "23 December 2026"
+const CONTACT = "mail@bosc.org.np"
+const link = "underline decoration-lime-500 decoration-2 underline-offset-4"
+---
+
+<Layout
+  title="BOSC - Terms of Service"
+  description="Terms for using the Birendra Open Source Club website and its social media publishing apps."
+  url="https://bosc.org.np/terms"
+>
+  <main class="pt-7 pb-20">
+    <Container>
+      <div class="relative flex flex-col items-center md:flex-row">
+        <Topic
+          title="Terms of Service"
+          description="The plain-language rules for using our website and apps."
+        />
+      </div>
+
+      <div class="max-w-3xl space-y-10 text-gray-700 text-lg">
+        <p class="text-base text-gray-500">
+          Last updated: {LAST_UPDATED}. These terms are set by the Birendra Open
+          Source Club (BOSC), a student club of Birendra Multiple Campus,
+          Bharatpur, Chitwan, Nepal.
+        </p>
+
+        <section>
+          <h2 class="text-2xl font-bold text-black mb-3">The website</h2>
+          <ul class="list-disc pl-6 space-y-2">
+            <li>
+              bosc.org.np is free to use. Notes, articles and resources are
+              shared for learning; check important details such as exam dates or
+              opportunity deadlines with the official source we link to.
+            </li>
+            <li>
+              The website's source code is open source under the MIT licence on
+              <a
+                href="https://github.com/b0sc/b0sc.github.io"
+                target="_blank"
+                rel="noopener noreferrer"
+                class={link}>GitHub</a
+              >. Articles and images belong to their authors unless stated
+              otherwise.
+            </li>
+            <li>
+              When you comment, contribute or contact us, be respectful and
+              follow our
+              <a
+                href="https://github.com/b0sc/b0sc.github.io/blob/main/CODE_OF_CONDUCT.md"
+                target="_blank"
+                rel="noopener noreferrer"
+                class={link}>Code of Conduct</a
+              >. We may remove content that breaks it.
+            </li>
+          </ul>
+        </section>
+
+        <section>
+          <h2 class="text-2xl font-bold text-black mb-3">
+            Our social media apps
+          </h2>
+          <p>
+            <strong>BOSC Access</strong> (Meta and LinkedIn) and
+            <strong>BOSC Page Manager</strong> (LinkedIn) are internal tools used
+            only by BOSC executives to publish to and manage BOSC's own Facebook
+            Page, Instagram account and LinkedIn Page. They are not offered to the
+            public. Using them is also subject to the
+            <a
+              href="https://developers.facebook.com/terms/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class={link}>Meta Platform Terms</a
+            >
+            and the
+            <a
+              href="https://www.linkedin.com/legal/l/api-terms-of-use"
+              target="_blank"
+              rel="noopener noreferrer"
+              class={link}>LinkedIn API Terms of Use</a
+            >. How they handle data is described in our
+            <a href="/privacy#social-apps" class={link}>Privacy Policy</a>, and
+            you can ask us to delete data at any time through
+            <a href="/data-deletion" class={link}>Data Deletion</a>.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="text-2xl font-bold text-black mb-3">No warranty</h2>
+          <p>
+            The website and apps are provided as they are, by volunteers,
+            without any warranty. BOSC is not liable for losses that come from
+            using them or from third-party sites we link to.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="text-2xl font-bold text-black mb-3">
+            Changes and contact
+          </h2>
+          <p>
+            We may update these terms and will change the date above when we do.
+            Questions:
+            <a href={`mailto:${CONTACT}`} class={link}>{CONTACT}</a>.
+          </p>
+        </section>
+      </div>
+    </Container>
+  </main>
+</Layout>

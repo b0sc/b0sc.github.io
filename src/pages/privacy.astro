@@ -3,6 +3,9 @@ import Layout from "../layouts/Layout.astro"
 import Container from "../components/Container.astro"
 import Topic from "../components/Topic.astro"
 
+const LAST_UPDATED = "23 December 2026"
+const CONTACT = "mail@bosc.org.np"
+
 const services = [
   {
     name: "Disqus",
@@ -39,19 +42,27 @@ const services = [
 ---
 
 <Layout
-  title="BOSC - Privacy"
-  description="What data the Birendra Open Source Club website collects, why, and who processes it."
+  title="BOSC - Privacy Policy"
+  description="What data the Birendra Open Source Club website and its social media publishing tools collect, why, and who processes it."
+  url="https://bosc.org.np/privacy"
 >
   <main class="pt-7 pb-20">
     <Container>
       <div class="relative flex flex-col items-center md:flex-row">
         <Topic
-          title="Privacy"
+          title="Privacy Policy"
           description="We keep this short because we collect very little. No ads, no analytics, no tracking by BOSC."
         />
       </div>
 
       <div class="max-w-3xl space-y-10 text-gray-700 text-lg">
+        <p class="text-base text-gray-500">
+          Last updated: {LAST_UPDATED}. This policy covers the website at
+          bosc.org.np and the tools BOSC uses to publish to its own social media
+          accounts. It is published by the Birendra Open Source Club (BOSC),
+          Birendra Multiple Campus, Bharatpur, Chitwan, Nepal.
+        </p>
+
         <section>
           <h2 class="text-2xl font-bold text-black mb-3">What we collect</h2>
           <ul class="list-disc pl-6 space-y-2">
@@ -98,14 +109,124 @@ const services = [
           </ul>
         </section>
 
-        <section>
+        <section id="social-apps">
+          <h2 class="text-2xl font-bold text-black mb-3">
+            Our social media publishing apps
+          </h2>
+          <p class="mb-3">
+            BOSC runs two small apps that are used only by the club's own
+            executives: <strong>BOSC Access</strong> on Meta (Facebook and Instagram)
+            and <strong>BOSC Access</strong> /
+            <strong>BOSC Page Manager</strong> on LinkedIn. They let us publish posts,
+            reels, stories and carousels to the BOSC Facebook Page, Instagram account
+            and LinkedIn Page, and read how those posts are doing. Nobody else signs
+            in to these apps, and they are not offered to the public.
+          </p>
+          <p class="mb-2">
+            Through the platforms' official APIs, the apps can:
+          </p>
+          <ul class="list-disc pl-6 space-y-2">
+            <li>publish and manage content on BOSC's own Page and accounts;</li>
+            <li>
+              read comments and messages sent to BOSC's accounts, so that an
+              executive can reply to them;
+            </li>
+            <li>
+              read aggregate insights (reach, likes, followers) for BOSC's own
+              posts.
+            </li>
+          </ul>
+          <p class="mt-3">What we do with that data:</p>
+          <ul class="list-disc pl-6 space-y-2">
+            <li>
+              We use it only to run BOSC's accounts: publishing, replying and
+              measuring how our posts perform.
+            </li>
+            <li>
+              We don't build profiles of people, sell data, share it with
+              advertisers or use it for any other purpose.
+            </li>
+            <li>
+              We don't keep copies of other people's comments, messages or
+              profile data. Post ids and aggregate numbers may be kept in our
+              internal posting log.
+            </li>
+            <li>
+              Access tokens are stored privately by the club's executives, are
+              never published, and can be revoked at any time from the
+              platform's settings.
+            </li>
+          </ul>
+          <p class="mt-3">
+            Your use of Facebook, Instagram and LinkedIn is governed by those
+            platforms' own privacy policies:
+            <a
+              href="https://www.facebook.com/privacy/policy/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-lime-500 decoration-2 underline-offset-4"
+              >Meta</a
+            >
+            and
+            <a
+              href="https://www.linkedin.com/legal/privacy-policy"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="underline decoration-lime-500 decoration-2 underline-offset-4"
+              >LinkedIn</a
+            >.
+          </p>
+        </section>
+
+        <section id="retention">
+          <h2 class="text-2xl font-bold text-black mb-3">
+            How long we keep data
+          </h2>
+          <p>
+            Newsletter and contact details are kept until you ask us to remove
+            them or unsubscribe. Data received through our social media apps is
+            not stored beyond what is described above. See
+            <a
+              href="/data-deletion"
+              class="underline decoration-lime-500 decoration-2 underline-offset-4"
+              >Data deletion</a
+            >
+            for how to ask us to delete anything.
+          </p>
+        </section>
+
+        <section id="changes">
+          <h2 class="text-2xl font-bold text-black mb-3">
+            Changes and contact
+          </h2>
+          <p>
+            If we change this policy we will update the date at the top of this
+            page. Questions about privacy go to
+            <a
+              href={`mailto:${CONTACT}`}
+              class="underline decoration-lime-500 decoration-2 underline-offset-4"
+              >{CONTACT}</a
+            >. See also our <a
+              href="/terms"
+              class="underline decoration-lime-500 decoration-2 underline-offset-4"
+              >Terms of Service</a
+            >.
+          </p>
+        </section>
+
+        <section id="your-choices">
           <h2 class="text-2xl font-bold text-black mb-3">Your choices</h2>
           <p>
             To unsubscribe, or to have your data corrected or deleted, email
             <a
-              href="mailto:mail@bosc.org.np"
+              href={`mailto:${CONTACT}`}
               class="underline decoration-lime-500 decoration-2 underline-offset-4"
-              >mail@bosc.org.np</a
+              >{CONTACT}</a
+            > or follow the steps on our
+            <a
+              href="/data-deletion"
+              class="underline decoration-lime-500 decoration-2 underline-offset-4"
+              >data deletion page</a
             >. The website's source code is public on
             <a
               href="https://github.com/b0sc/b0sc.github.io"

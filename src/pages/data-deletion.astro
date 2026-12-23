@@ -1,0 +1,101 @@
+---
+import Layout from "../layouts/Layout.astro"
+import Container from "../components/Container.astro"
+import Topic from "../components/Topic.astro"
+
+const CONTACT = "mail@bosc.org.np"
+const link = "underline decoration-lime-500 decoration-2 underline-offset-4"
+---
+
+<Layout
+  title="BOSC - Data Deletion"
+  description="How to ask the Birendra Open Source Club to delete data it holds about you, including data received through its Facebook, Instagram and LinkedIn apps."
+  url="https://bosc.org.np/data-deletion"
+>
+  <main class="pt-7 pb-20">
+    <Container>
+      <div class="relative flex flex-col items-center md:flex-row">
+        <Topic
+          title="Data Deletion"
+          description="How to have BOSC delete any data it holds about you."
+        />
+      </div>
+
+      <div class="max-w-3xl space-y-10 text-gray-700 text-lg">
+        <section>
+          <h2 class="text-2xl font-bold text-black mb-3">What we may hold</h2>
+          <ul class="list-disc pl-6 space-y-2">
+            <li>
+              your name and email address, if you joined our newsletter or used
+              the contact form;
+            </li>
+            <li>
+              comments or messages you sent to BOSC's Facebook Page, Instagram
+              account or LinkedIn Page, which our <strong>BOSC Access</strong>
+              apps can read so that we can reply (see our
+              <a href="/privacy#social-apps" class={link}>Privacy Policy</a>).
+            </li>
+          </ul>
+          <p class="mt-3">
+            Our apps do not let anyone else sign in, and we do not keep copies
+            of other people's social media profile data.
+          </p>
+        </section>
+
+        <section>
+          <h2 class="text-2xl font-bold text-black mb-3">
+            How to request deletion
+          </h2>
+          <ol class="list-decimal pl-6 space-y-2">
+            <li>
+              Email <a
+                href={`mailto:${CONTACT}?subject=Data%20deletion%20request`}
+                class={link}>{CONTACT}</a
+              >
+              with the subject <strong>"Data deletion request"</strong>.
+            </li>
+            <li>
+              Tell us the email address or the Facebook, Instagram or LinkedIn
+              account name the request is about, and what you want deleted.
+            </li>
+            <li>
+              We will confirm by email and delete the data within
+              <strong>30 days</strong>, including any copies in our posting
+              records.
+            </li>
+          </ol>
+        </section>
+
+        <section>
+          <h2 class="text-2xl font-bold text-black mb-3">
+            Removing our apps' access yourself
+          </h2>
+          <p class="mb-3">
+            You can also delete your own comments or messages on our posts at
+            any time from the platform itself. If you ever granted one of our
+            apps access to your account, you can remove it:
+          </p>
+          <ul class="list-disc pl-6 space-y-2">
+            <li>
+              <strong>Facebook:</strong> Settings &amp; privacy → Settings → Apps
+              and websites → select <em>BOSC Access</em> → Remove.
+            </li>
+            <li>
+              <strong>Instagram:</strong> Settings → Website permissions → Apps and
+              websites → remove <em>BOSC Access</em>.
+            </li>
+            <li>
+              <strong>LinkedIn:</strong> Settings → Data privacy → Permitted services
+              → remove <em>BOSC Access</em> or
+              <em>BOSC Page Manager</em>.
+            </li>
+          </ul>
+          <p class="mt-3">
+            Removing an app stops all further access. Email us as above if you
+            also want anything we already received deleted.
+          </p>
+        </section>
+      </div>
+    </Container>
+  </main>
+</Layout>

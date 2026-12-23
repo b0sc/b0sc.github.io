@@ -99,6 +99,8 @@ The site is built with [Astro](https://astro.build) and [Tailwind CSS](https://t
 | `/mentorship`                 | `src/pages/mentorship/`                            |
 | `/brand`                      | `src/pages/brand.astro` (logos in `public/brand/`) |
 | `/privacy`                    | `src/pages/privacy.astro`                          |
+| `/terms`                      | `src/pages/terms.astro`                            |
+| `/data-deletion`              | `src/pages/data-deletion.astro`                    |
 | `/blogs/...`                  | Legacy URLs that redirect to `/explore/...`        |
 
 ### Adding content
@@ -116,3 +118,7 @@ The site is built with [Astro](https://astro.build) and [Tailwind CSS](https://t
 
 - Use the brand colors from `tailwind.config.mjs`: `lime-500` for accents and `zinc-900` for primary buttons. They extend Tailwind's default palette, so standard utilities also work.
 - Pages under `/explore` use the CSS theme tokens (`--text-color`, `--text-muted`, ...) defined in `src/styles/global.css`.
+
+### Policy pages and the social media apps
+
+`/privacy`, `/terms` and `/data-deletion` are the URLs registered with the club's Meta app (**BOSC Access**) and LinkedIn apps. Meta requires them for the app to stay in Live mode, so keep these URLs stable, and update the policy text and its "Last updated" date if the apps start doing anything new with data. The app icon uploaded to Meta is `public/brand/bosc-app-icon-1024.png`.
