@@ -1,0 +1,66 @@
+---
+// One achievement from src/data/achievements.json
+interface Props {
+  achievement: {
+    id: string
+    date: string
+    title: string
+    event: string
+    category: string
+    team: string[]
+    summary: string
+    image?: string
+    links: { label: string; url: string }[]
+  }
+}
+
+const { achievement: a } = Astro.props as Props
+const when = new Date(a.date).toLocaleDateString("en-US", {
+  year: "numeric",
+  month: "long",
+  day: "numeric",
+})
+---
+
+<article
+  id={a.id}
+  class="p-8 bg-white rounded-[40px] shadow-card border border-zinc-900 flex flex-col gap-4 text-black"
+>
+  {
+    a.image && (
+      <img
+        src={a.image}
+        alt={a.title}
+        loading="lazy"
+        class="w-full rounded-3xl object-cover"
+      />
+    )
+  }
+  <div class="flex flex-wrap items-center gap-2 text-sm">
+    <span class="px-2 py-0.5 bg-lime-500 rounded-md font-medium">
+      {a.category}
+    </span>
+    <time datetime={a.date} class="text-gray-500">{when}</time>
+  </div>
+  <h3 class="text-2xl font-extrabold tracking-tight">{a.title}</h3>
+  <p class="text-sm text-gray-500">{a.event}</p>
+  <p class="text-gray-700">{a.summary}</p>
+  <p class="text-sm">
+    <span class="font-medium">Team:</span>
+    {a.team.join(", ")}
+  </p>
+  <div class="flex flex-wrap gap-3 mt-2">
+    {
+      a.links.map((link) => (
+        <a
+          href={link.url}
+          target="_blank"
+          rel="noopener noreferrer"
+          class="px-4 py-1.5 rounded-xl border border-zinc-900 hover:bg-zinc-900 hover:text-white transition-colors"
+        >
+          {link.label} ↗
+        </a>
+      ))
+    }
+  </div>
+</article>

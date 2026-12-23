@@ -1,0 +1,34 @@
+---
+// Home page highlight: the latest achievement from src/data/achievements.json
+import Container from "./Container.astro"
+import Topic from "./Topic.astro"
+import AchievementCard from "./Cards/AchievementCard.astro"
+import achievements from "../data/achievements.json"
+
+const latest = [...achievements].sort((a, b) => b.date.localeCompare(a.date))[0]
+---
+
+{
+  latest && (
+    <Container>
+      <div
+        class="relative flex flex-col items-center md:flex-row"
+        id="achievements"
+      >
+        <Topic
+          title="Achievements"
+          description="Recognition our members have earned in competitions and research"
+        />
+      </div>
+      <AchievementCard achievement={latest} />
+      <div class="mt-6 text-center">
+        <a
+          href="/explore/achievements"
+          class="text-lg underline underline-offset-4 hover:text-lime-700"
+        >
+          All achievements →
+        </a>
+      </div>
+    </Container>
+  )
+}

@@ -1,0 +1,40 @@
+---
+import Layout from "../../layouts/Layout.astro"
+import Container from "../../components/Container.astro"
+import ExploreNav from "../../components/ExploreNav.astro"
+import AchievementCard from "../../components/Cards/AchievementCard.astro"
+import achievements from "../../data/achievements.json"
+
+export const prerender = true
+
+// Newest first. Add new entries to src/data/achievements.json.
+const sorted = [...achievements].sort((a, b) => b.date.localeCompare(a.date))
+---
+
+<Layout
+  title="BOSC - Achievements"
+  description="Competitions, awards and recognition earned by Birendra Open Source Club members."
+  url="https://bosc.org.np/explore/achievements"
+>
+  <main class="pt-7 pb-16">
+    <Container>
+      <div class="flex flex-col md:flex-row">
+        <ExploreNav />
+
+        <div class="flex-1 p-4">
+          <h2
+            class="mb-4 text-3xl lg:text-4xl tracking-tight font-extrabold text-[var(--text-color)] text-center"
+          >
+            Achievements
+          </h2>
+          <p class="text-center text-[var(--text-muted)]">
+            Competitions, awards and recognition earned by BOSC members.
+          </p>
+          <div class="grid gap-8 mt-12">
+            {sorted.map((a) => <AchievementCard achievement={a} />)}
+          </div>
+        </div>
+      </div>
+    </Container>
+  </main>
+</Layout>
